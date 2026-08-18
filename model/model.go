@@ -21,7 +21,7 @@ import (
 	"time"
 )
 
-// Package model defines the internal representation of a module.
+// Package model defines the representation of a module.
 //
 // A module is authored as a human-friendly modfile (Modfile.yml) and compiled
 // into the structures of this package by mgw-modfile-lib. Whereas the modfile
